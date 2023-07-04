@@ -172,7 +172,7 @@ Neste projeto, verificamos se você é capaz de:
 
   ### Executando todos os testes
 
-  Para executar os testes com o .NET, execute o comando dentro do diretório do seu projeto `src/TrybeGames` ou de seus testes `src/TrybeGames.Test`!
+  Para executar os testes com o .NET, execute o comando dentro do diretório do seu projeto `src/`.
 
   ```
   dotnet test
