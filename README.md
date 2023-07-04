@@ -13,7 +13,7 @@ Ao iniciar este projeto, você concorda com as diretrizes do [Código de Conduta
 ## Entregáveis
 
 <details>
-<summary><strong>🤷🏽‍♀️ Como entregar</strong></summary>
+<summary><strong> 🤷🏽‍♀️ Como entregar</strong></summary>
 
 Para entregar o seu projeto você deverá criar um _Pull Request_ neste repositório.
 
@@ -49,8 +49,10 @@ Neste projeto, verificamos se você é capaz de:
 - Este projeto é individal
 
 - Serão 2 dias de projeto.
-
-- Data para entrega final do projeto:`[atualizar]` - 14:00h`.
+  
+- Data para entrega no prazo regular:`13/07/2023 - 14:00h`.
+  
+- Data para entrega final do projeto:`11/08/2023 - 14:00h`.
 
 </details>
 
