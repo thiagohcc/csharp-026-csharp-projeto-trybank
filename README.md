@@ -51,8 +51,6 @@ Neste projeto, verificamos se você é capaz de:
 - Serão 2 dias de projeto.
   
 - Data para entrega no prazo regular:`13/07/2023 - 14:00h`.
-  
-- Data para entrega final do projeto:`11/08/2023 - 14:00h`.
 
 </details>
 
