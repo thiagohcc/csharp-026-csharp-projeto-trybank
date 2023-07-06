@@ -38,7 +38,21 @@ public class Trybank
     // 2. Construa a funcionalidade de fazer Login
     public void Login(int number, int agency, int pass)
     {
-        throw new NotImplementedException();
+        if (Logged == true) throw new AccessViolationException("Usuário já está logado");
+        for (int index = 0; index < registeredAccounts; index++)
+        {
+            if (Bank[index, 0] == number && Bank[index, 1] == agency)
+            {
+                if (Bank[index, 2] != pass) {
+                    throw new ArgumentException("Senha incorreta");
+                } else {
+                    Logged = true;
+                    loggedUser = index;
+                }
+            } else {
+                throw new ArgumentException("Agência + Conta não encontrada");
+            }
+        }
     }
 
     // 3. Construa a funcionalidade de fazer Logout
