@@ -80,7 +80,13 @@ public class Trybank
     // 6. Construa a funcionalidade de sacar dinheiro
     public void Withdraw(int value)
     {
-        throw new NotImplementedException();
+        IsNotLogged();
+        if (Bank[loggedUser, 3] < value)
+        {
+            throw new InvalidOperationException("Saldo Insuficiente");
+        } else {
+            Bank[loggedUser, 3] -= value;
+        }
     }
 
     // 7. Construa a funcionalidade de transferir dinheiro entre contas
